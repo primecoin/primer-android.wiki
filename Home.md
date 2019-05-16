@@ -1,7 +1,5 @@
 ### Current Build Instructions (As of May 2019)
 
-NOTE: Android Studio 3.1.4 is known to work. Latest has compatibility issues.
-
 ```
 git clone ssh://git@github.com/primecoin/primer-android
 cd primer-android
@@ -13,4 +11,5 @@ cd primerj
 git submodule init
 git submodule update
 ```
-
+Then proceed with Android Studio build.
+**NOTE: Android Studio 3.1.4 is known to work. Latest has compatibility issues.**

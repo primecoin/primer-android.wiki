@@ -6,7 +6,7 @@ NOTE: Android Studio 3.1.4 is known to work. Latest has compatibility issues.
 git clone ssh://git@github.com/primecoin/primer-android
 cd primer-android
 ```
-Use last known good commit consistent with the current primerj:
+Use last known good commit consistent with the current primerj (requiring proper setup of ssh access to github):
 ```
 git checkout f7437d8
 cd primerj

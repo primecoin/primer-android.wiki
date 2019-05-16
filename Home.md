@@ -5,7 +5,7 @@ git clone ssh://git@github.com/primecoin/primer-android
 cd primer-android
 ```
 Master branch is now at the last known good commit consistent with the submodule primerj.  
-**Note: proper setup of ssh access to github is required.**
+**NOTE: proper setup of ssh access to github is needed.**
 ```
 cd primerj
 git submodule init

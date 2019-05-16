@@ -11,5 +11,5 @@ cd primerj
 git submodule init
 git submodule update
 ```
-Then proceed with Android Studio build.
+Then proceed with Android Studio build.  
 **NOTE: Android Studio 3.1.4 is known to work. Latest has compatibility issues.**
